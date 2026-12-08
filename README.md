@@ -26,7 +26,7 @@
 <p align="center">
   <a href="https://lopix.dev"><img src="https://github.com/user-attachments/assets/75714599-6c75-42c0-b060-da2b345381f7" width="150" align="middle" alt="Enter the Room"/></a>
   &nbsp;
-  <a href="https://os.lopix.dev"><img src="https://github.com/user-attachments/assets/639e82d3-12e2-4986-b851-fa9f3fea2b28" width="112" align="middle" alt="LOPIX OS"/></a>
+  <a href="https://os.lopix.dev"><img src="https://github.com/user-attachments/assets/639e82d3-12e2-4986-b851-fa9f3fea2b28" width="90" align="middle" alt="LOPIX OS"/></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://projects.lopix.dev"><img src="https://github.com/user-attachments/assets/7e29b582-a7fd-41fb-a357-1586ff18c4ad" width="200" align="middle" alt="LOPIX Projects"/></a> 
 </p>
