@@ -13,7 +13,7 @@
 
 <p align="center">
   My projects span backend systems, full-stack applications,
-  AI agent orchestration, automation workflows, and<br/>
+  AI agent orchestration, automation workflows, and
   interactive digital experiences.
 </p>
 
