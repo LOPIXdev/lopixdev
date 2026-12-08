@@ -1,62 +1,34 @@
-<div align="center">
-
-### Hey, it's Berk.
-<br clear="right"/><img width="885" height="218" alt="Sci-Fi Divider Light Sweep Animation (2x)" src="https://github.com/user-attachments/assets/907f0b0d-54f8-4f68-8c62-a66d2cea0fdb" />
-
+<h3 align="center">
+  Hey, it's Berk.<br/>
+  <picture>
+    <img src="https://github.com/user-attachments/assets/980720f5-5913-4a7d-ba73-b252e17d15dd" width="880" alt=""/>
+  </picture>
+</h3>
+<picture>
+<img align="right" width="212" height="314" alt="LOPIX" src="https://github.com/user-attachments/assets/47db970a-7f71-47c9-9426-53cd6351a4d9"/>
+</picture>
 <p align="center">
-  <img src="./assets/dividers/line-light.png" width="180" alt="divider" />
+  Building software, agents and experiments at <b>LOPIX</b>.
 </p>
 
-</div>
+<p align="center">
+  My projects span backend systems, full-stack applications,
+  AI agent orchestration, automation workflows, and<br/>
+  interactive digital experiences.
+</p>
 
-<img align="right" width="212" height="314" alt="FINAL-GIF-clean" src="https://github.com/user-attachments/assets/47db970a-7f71-47c9-9426-53cd6351a4d9" />
+<p align="center">
+  I'm interested in how software architecture, data, and AI
+  can work together — from solving practical problems to
+  exploring unconventional ideas through experimentation.
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://lopix.dev"><img src="https://github.com/user-attachments/assets/75714599-6c75-42c0-b060-da2b345381f7" width="150" align="middle" alt="Enter the Room"/></a>
+  &nbsp;
+  <a href="https://os.lopix.dev"><img src="https://github.com/user-attachments/assets/639e82d3-12e2-4986-b851-fa9f3fea2b28" width="112" align="middle" alt="LOPIX OS"/></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://projects.lopix.dev"><img src="https://github.com/user-attachments/assets/7e29b582-a7fd-41fb-a357-1586ff18c4ad" width="200" align="middle" alt="LOPIX Projects"/></a>
+</p>
 
-Building software, agents and experiments at <b>LOPIX</b>.
-
-I work across backend systems, AI orchestration, automation tools, interactive web experiences, and engineering showcases — turning ideas into products, prototypes, and technical experiments.
-
-</div>
-
-<br>
-
-<div align="center">
-
-<a href="https://lopix.dev">
-  <img src="./assets/logos/lopix-mark.png" width="18" alt="LOPIX logo" />
-</a>
-&nbsp;
-<a href="https://lopix.dev"><b>LOPIX.DEV</b></a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-
-<a href="https://os.lopix.dev">
-  <img src="./assets/logos/lopix-os.png" width="18" alt="LOPIX OS logo" />
-</a>
-&nbsp;
-<a href="https://os.lopix.dev"><b>OS.LOPIX.DEV</b></a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-
-<a href="https://projects.lopix.dev">
-  <img src="./assets/logos/lopix-projects.png" width="18" alt="Projects logo" />
-</a>
-&nbsp;
-<a href="https://projects.lopix.dev"><b>PROJECTS</b></a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-
-<a href="https://linkedin.com/in/berksacti">
-  <img src="./assets/logos/linkedin.png" width="18" alt="LinkedIn logo" />
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/berksacti"><b>LINKEDIN</b></a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-
-<a href="https://github.com/LOPIXdev/lopix-tech-university-sis">
-  <img src="./assets/logos/github-mark-white.png" width="18" alt="GitHub logo" />
-</a>
-&nbsp;
-<a href="https://github.com/LOPIXdev/lopix-tech-university-sis"><b>FLAGSHIP REPO</b></a>
-
-</div>
-
-
+<br clear="right"/>
